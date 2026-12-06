@@ -1,10 +1,10 @@
 {
   "name": "unhatv",
-  "version": "1.0.0",
-  "description": "Abre o player da rede local em tela cheia na TV.",
+  "version": "1.1.0",
+  "description": "Abre o UniTV próprio em tela cheia na TV.",
   "packageType": "mods",
   "appName": "UnhaTV",
-  "websiteURL": "http://192.168.18.194:4173/",
+  "websiteURL": "https://unitv-web-production-f56bc539.up.railway.app/",
   "main": "inject.js",
   "evaluateScriptOnDocumentStart": false,
   "keys": ["ChannelUp", "ChannelDown", "MediaPlayPause", "MediaPlay", "MediaPause", "MediaStop", "MediaFastForward", "MediaRewind", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9"],
